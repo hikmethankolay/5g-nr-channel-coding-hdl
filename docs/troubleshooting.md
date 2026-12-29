@@ -28,7 +28,7 @@ bits. Usual causes: the HDL design was changed and not rebuilt, or the MEX funct
 before the trace was recorded (`clear ldpc_encoder_hdl_mex`), so MATLAB did not start from reset.
 
 **`verilator: command not found` or an unknown option `--binary`.**
-Install Verilator 5. The complete compiler output is in `build/<core>/sim/build.log`.
+Install Verilator 5.046 or newer. The complete compiler output is in `build/<core>/sim/build.log`.
 
 **`Unsupported: Delayed assignment to array inside for loops`.**
 Verilator is too old. Version 5.020 stops with this message, version 5.046 works.

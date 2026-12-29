@@ -106,7 +106,7 @@ isequal(bits, c)                                     % 1: all errors corrected
 **Only Verilog.** Copy a folder such as `rtl/ldpc_encoder_hdl/` into your FPGA project. The
 [encoder page](docs/blocks/ldpc_encoder.md#usage-example) has an instantiation template.
 
-**Everything** (needs MATLAB Coder, HDL Coder, 5G Toolbox and Verilator 5):
+**Everything** (needs MATLAB Coder, HDL Coder, 5G Toolbox and Verilator 5.046):
 
 ```bash
 matlab -batch "addpath tools; buildAll"              # MEX and Verilog of every core
