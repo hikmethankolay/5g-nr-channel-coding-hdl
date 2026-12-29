@@ -1,0 +1,31 @@
+name: Problem report
+description: A wrong result, a failing build or a mistake in the documentation
+labels: [bug]
+body:
+  - type: input
+    id: core
+    attributes:
+      label: Core, function or page
+      placeholder: ldpc_decoder_hdl
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens, and what did you expect?
+      description: Name the clause of TS 38.212 if you compare with it.
+    validations:
+      required: true
+  - type: textarea
+    id: repeat
+    attributes:
+      label: Smallest input that shows it
+      description: The configuration ports or function arguments, and the data.
+      render: matlab
+    validations:
+      required: true
+  - type: input
+    id: tools
+    attributes:
+      label: Tool versions
+      placeholder: MATLAB R2026b, Verilator 5.046, Vivado 2026.1

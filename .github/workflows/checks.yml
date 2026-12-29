@@ -1,0 +1,72 @@
+name: checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verilog:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: sudo apt-get update && sudo apt-get install -y --no-install-recommends verilator
+      - name: Check every core with Verilator
+        run: |
+          for d in rtl/*/; do
+            core=$(basename "$d")
+            echo "$core"
+            verilator --lint-only -Wno-WIDTH -Wno-LATCH --top-module "$core" "$d"*.v
+          done
+      - name: No module name twice
+        run: '! grep -hoP "^module \K\w+" -r rtl | sort | uniq -d | grep .'
+
+  docs:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Links, file names, diagrams
+        run: python3 tools/checkDocs.py
+      - name: The diagrams match their sources
+        run: |
+          python3 docs/diagrams/generate.py
+          git diff --exit-code --stat docs/images
+          test -z "$(git status --porcelain docs/images)"
+
+  commits:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Conventional Commits
+        env:
+          TITLE: ${{ github.event.pull_request.title }}
+          BASE: ${{ github.event.pull_request.base.sha }}
+          HEAD: ${{ github.event.pull_request.head.sha }}
+        run: |
+          rule='^(feat|fix|docs|test|build|ci|refactor|perf|chore|revert)(\([a-z-]+\))?!?: [^A-Z ].{0,}[^.]$'
+          bad=0
+          while IFS= read -r line; do
+            if ! grep -qP "$rule" <<< "$line" || [ "${#line}" -gt 72 ]; then
+              echo "not in the format of CONTRIBUTING.md: $line"
+              bad=1
+            fi
+          done < <(printf '%s\n' "$TITLE"; git log --no-merges --format=%s "$BASE..$HEAD")
+          exit $bad
