@@ -33,8 +33,9 @@ Install the open source tools on Fedora:
 sudo dnf install verilator gcc-c++ python3
 ```
 
-On Debian or Ubuntu the package names are `verilator g++ python3`. The RTL check uses
-`verilator --binary`, so it needs Verilator 5.
+On Debian or Ubuntu the package names are `verilator g++ python3`, but check the version with `verilator --version`. Version
+5.046 was used. The package of Ubuntu 24.04 is 5.020, and that version cannot read the LDPC decoder. In this case
+[build Verilator from its sources](https://verilator.org/guide/latest/install.html).
 
 ## 2. Get the project
 
