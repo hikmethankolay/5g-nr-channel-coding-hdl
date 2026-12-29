@@ -1,0 +1,40 @@
+function buildAll()
+%buildAll Builds the MEX and the Verilog of every core
+b = false;  u8 = uint8(0);  u16 = uint16(0);  u32 = uint32(0);  llr = fi(0,1,6,0);  sym = fi(0,0,2,0);
+rm = {u16,u16,u16,u16,u16,u16,u8,u32};
+buildCore('crc_hdl',                 {b,u8,b,b,b,b});
+buildCore('cb_segment_hdl',          {b,u8,u16,u16,b,b,b});
+buildCore('cb_desegment_hdl',        {b,u8,u16,u16,b,b,b});
+buildCore('ldpc_encoder_hdl',        {b,b,u16,b,b});
+buildCore('ldpc_decoder_hdl',        {b,b,u16,u8,llr,b});
+buildCore('ldpc_ratematch_hdl',      [{b},rm,{b,b}]);
+buildCore('ldpc_raterecover_hdl',    [{b,b},rm,{llr,b}]);
+buildCore('pbch_payload_hdl',        {b,u16,b,u8,u8,u16,b,b});
+buildCore('polar_encoder_hdl',       {b,u16,u16,b,b,b});
+buildCore('polar_ratematch_hdl',     {b,u16,u16,b,b,b,b});
+buildCore('polar_raterecover_hdl',   {b,u16,u16,b,b,llr,b});
+buildCore('polar_decoder_hdl',       {b,u8,u16,sym,u16,llr,sym,fi(0,0,10,0),b});
+buildCore('small_block_encoder_hdl', {b,u8,u8,fi(0,0,21,0),b,b});
+buildCore('small_block_decoder_hdl', {b,u8,u8,fi(0,0,21,0),llr,b});
+buildCore('ulsch_mux_hdl',           [{b,u8,b}, repmat({u16},1,9), {b,b,sym,b,sym,b,sym,b}]);
+buildCore('field_packer_hdl',        {fi(0,0,32,0),u8,b,b});
+buildCore('slsch_mux_hdl',           {b,b,u8,u16,fi(0,0,21,0),b,b,b,b});
+buildCore('wus_encoder_hdl',         {b,u8,u16,u8,b,b});
+buildCore('slsch_demux_hdl',         {b,b,u8,u16,fi(0,0,21,0),llr,b});
+buildCore('wus_decoder_hdl',         {b,u8,u16,u8,llr,b});
+buildCore('dci_crc_hdl',             {b,u16,b,b,b});
+buildCore('uci_segment_hdl',         {b,u16,u32,b,b});
+buildCore('uci_desegment_hdl',       {b,u16,u32,b,b});
+buildCore('pbch_payload_rx_hdl',     {b,u8,u16,b,b});
+buildCore('cbg_select_hdl',          {b,u8,u8,u8,u8,u8,b,b,b});
+buildCore('cbg_merge_hdl',           {b,u8,u16,u8,u8,u8,u8,b,b,b,b});
+buildCore('harq_buffer_hdl',         {b,b,fi(0,0,18,0),u16,llr,b});
+buildCore('uci_concat_hdl',          {b,b,u16,u32,llr,b});
+buildCore('ulsch_demux_hdl',         [{b,u8,b}, repmat({u16},1,9), {llr,b}]);
+buildCore('sch_setup_hdl',           {b,fi(0,0,21,0),u16,fi(0,0,21,0),u8,u8,fi(0,0,2,0),fi(0,0,21,0),u8,u8,b,u16,b});
+buildCore('sci2_setup_hdl',          [{b,u8,u8,u16,u8,u16,u8,u8,b}, repmat({u8},1,4), {u16,u16,u8,u8,u16,b,u8,fi(0,0,21,0)}]);
+buildCore('polar_decoder_setup_hdl', {b,u16,u16,b,b});
+buildCore('pucch_setup_hdl',         {b,u8,u8,u8,fi(0,0,14,0),u8,u8,b,u16,u8,b});
+buildCore('uci_pusch_setup_hdl',     [{b,b,u8,fi(0,0,12,0),u8,u16,u8,b,u8,u8,u8,fi(0,0,24,0),u16,u8}, repmat({u16},1,9)]);
+buildCore('ulsch_mux_setup_hdl',     {b,b,u8,fi(0,0,12,0),u8,u16,u8,b,u16,b,u16,u16,u16,u16,b});
+end
