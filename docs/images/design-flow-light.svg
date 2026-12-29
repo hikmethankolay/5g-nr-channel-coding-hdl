@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="928" height="392" viewBox="0 0 928 392" role="img" aria-labelledby="design-flow-light-title design-flow-light-desc">
+<title id="design-flow-light-title">From the specification to Verilog</title>
+<desc id="design-flow-light-desc">Tables are read from the 3GPP document. Models and hardware designs use them, and each result is compared with an independent one.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#4f5d75"/></marker><marker id="arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#bf4520"/></marker></defs>
+<rect width="928" height="392" rx="8" fill="#f5f5f5"/>
+<path d="M184 64 L248 64" fill="none" stroke="#4f5d75" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M408 64 L472 64" fill="none" stroke="#4f5d75" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M328 96 L328 144" fill="none" stroke="#4f5d75" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M408 176 L472 176" fill="none" stroke="#4f5d75" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M632 176 L728 176" fill="none" stroke="#4f5d75" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M616 208 L616 264 A8 8 0 0 0 624 272 L728 272" fill="none" stroke="#4f5d75" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M728 64 L632 64" fill="none" stroke="#4f5d75" stroke-width="1.4" stroke-dasharray="5,4" marker-end="url(#arrow)"/>
+<path d="M632 80 L696 80 A8 8 0 0 1 704 88 L704 152 A8 8 0 0 0 712 160 L728 160" fill="none" stroke="#4f5d75" stroke-width="1.4" stroke-dasharray="5,4" marker-end="url(#arrow)"/>
+<path d="M808 208 L808 256" fill="none" stroke="#4f5d75" stroke-width="1.4" stroke-dasharray="5,4" marker-end="url(#arrow)"/>
+<text x="680" y="54" fill="#5a6580" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">compare</text>
+<text x="738.87" y="124" fill="#5a6580" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">compare</text>
+<text x="853.1" y="236" fill="#5a6580" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">each cycle</text>
+<rect x="40" y="32" width="144" height="64" rx="6" fill="#e5eaf3" stroke="#2e5aa8"/>
+<text x="112" y="60" fill="#2d3142" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">3GPP document</text>
+<text x="112" y="78" fill="#5a6580" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">.docx</text>
+<rect x="248" y="32" width="160" height="64" rx="6" fill="#e4e6ea" stroke="#4f5d75"/>
+<text x="328" y="60" fill="#2d3142" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Tables</text>
+<text x="328" y="78" fill="#5a6580" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">data/*.csv</text>
+<rect x="248" y="144" width="160" height="64" rx="6" fill="#e4e6ea" stroke="#4f5d75"/>
+<text x="328" y="172" fill="#2d3142" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Table functions</text>
+<text x="328" y="190" fill="#5a6580" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">hdl/*Rom.m</text>
+<rect x="472" y="32" width="160" height="64" rx="6" fill="#f5f5f5" stroke="#2d3142"/>
+<text x="552" y="60" fill="#2d3142" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Reference models</text>
+<text x="552" y="78" fill="#5a6580" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">src/</text>
+<rect x="472" y="144" width="160" height="64" rx="6" fill="#f1e7e4" stroke="#bf4520"/>
+<text x="552" y="172" fill="#2d3142" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">HDL designs</text>
+<text x="552" y="190" fill="#5a6580" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">hdl/</text>
+<rect x="728" y="32" width="160" height="64" rx="6" fill="#f5f5f5" stroke="#4f5d75" stroke-dasharray="5,4"/>
+<text x="808" y="60" fill="#2d3142" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">5G Toolbox</text>
+<text x="808" y="78" fill="#5a6580" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">independent</text>
+<rect x="728" y="144" width="160" height="64" rx="6" fill="#f5f5f5" stroke="#2d3142"/>
+<text x="808" y="172" fill="#2d3142" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Compiled design</text>
+<text x="808" y="190" fill="#5a6580" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">build/*_mex</text>
+<rect x="728" y="256" width="160" height="64" rx="6" fill="#f5f5f5" stroke="#2d3142"/>
+<text x="808" y="284" fill="#2d3142" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Verilog</text>
+<text x="808" y="302" fill="#5a6580" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">rtl/</text>
+<path d="M40 356 H888" fill="none" stroke="#bfc0c0" stroke-width="1"/>
+<rect x="40" y="366" width="16" height="12" rx="2" fill="#f5f5f5" stroke="#2d3142"/>
+<text x="62" y="376" fill="#5a6580" font-size="11" font-weight="400" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="start">processing step</text>
+<rect x="179.7" y="366" width="16" height="12" rx="2" fill="#e4e6ea" stroke="#4f5d75"/>
+<text x="201.7" y="376" fill="#5a6580" font-size="11" font-weight="400" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="start">memory or table</text>
+<rect x="319.4" y="366" width="16" height="12" rx="2" fill="#e5eaf3" stroke="#2e5aa8"/>
+<text x="341.4" y="376" fill="#5a6580" font-size="11" font-weight="400" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="start">input or output</text>
+<rect x="459.1" y="366" width="16" height="12" rx="2" fill="#f1e7e4" stroke="#bf4520"/>
+<text x="481.1" y="376" fill="#5a6580" font-size="11" font-weight="400" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="start">the main part</text>
+<rect x="586.04" y="366" width="16" height="12" rx="2" fill="#f5f5f5" stroke="#4f5d75" stroke-dasharray="3,2"/>
+<text x="608.04" y="376" fill="#5a6580" font-size="11" font-weight="400" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="start">outside this block</text>
+</svg>

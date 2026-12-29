@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="388" viewBox="0 0 880 388" role="img" aria-labelledby="interface-timing-dark-title interface-timing-dark-desc">
+<title id="interface-timing-dark-title">One block through a core</title>
+<desc id="interface-timing-dark-desc">Start is accepted while idle is high. Input values are taken while in_valid and in_ready are high. Later the output follows, and out_last marks its end.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#bfc0c0"/></marker><marker id="arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#f08a59"/></marker></defs>
+<rect width="880" height="388" rx="8" fill="#2d3142"/>
+<rect x="180" y="20" width="50" height="316" rx="0" fill="#413a44" stroke="none"/>
+<text x="40" y="47" fill="#f5f5f5" font-size="13" font-weight="600" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="start">clk</text>
+<path d="M130 52 H130 V30 H155.0 V52 H180 V30 H205.0 V52 H230 V30 H255.0 V52 H280 V30 H305.0 V52 H330 V30 H355.0 V52 H380 V30 H405.0 V52 H430 V30 H455.0 V52 H480 V30 H505.0 V52 H530 V30 H555.0 V52 H580 V30 H605.0 V52 H630 V30 H655.0 V52 H680 V30 H705.0 V52 H730 V30 H755.0 V52 H780 V30 H805.0 V52 H830" fill="none" stroke="#bfc0c0" stroke-width="1.4"/>
+<text x="40" y="87" fill="#f5f5f5" font-size="13" font-weight="600" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="start">start</text>
+<path d="M130 92 V92 H180 V70 H230 V92 H280 V92 H330 V92 H380 V92 H430 V92 H480 V92 H530 V92 H580 V92 H630 V92 H680 V92 H730 V92 H780 V92 H830" fill="none" stroke="#f08a59" stroke-width="1.8"/>
+<text x="40" y="127" fill="#f5f5f5" font-size="13" font-weight="600" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="start">config</text>
+<path d="M130 121.0 H180  M230 121.0 H830" fill="none" stroke="#6b7186" stroke-width="1.4"/>
+<rect x="180" y="110" width="50" height="22" rx="4" fill="#2d3142" stroke="#f08a59"/>
+<text x="205" y="126" fill="#f5f5f5" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">values</text>
+<text x="40" y="167" fill="#f5f5f5" font-size="13" font-weight="600" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="start">idle</text>
+<path d="M130 150 V150 H180 V150 H230 V172 H280 V172 H330 V172 H380 V172 H430 V172 H480 V172 H530 V172 H580 V172 H630 V172 H680 V172 H730 V172 H780 V150 H830" fill="none" stroke="#f5f5f5" stroke-width="1.8"/>
+<text x="40" y="207" fill="#f5f5f5" font-size="13" font-weight="600" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="start">in_ready</text>
+<path d="M130 212 V212 H180 V212 H230 V190 H280 V190 H330 V190 H380 V190 H430 V190 H480 V212 H530 V212 H580 V212 H630 V212 H680 V212 H730 V212 H780 V212 H830" fill="none" stroke="#f5f5f5" stroke-width="1.8"/>
+<text x="40" y="247" fill="#f5f5f5" font-size="13" font-weight="600" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="start">in_valid</text>
+<path d="M130 252 V252 H180 V252 H230 V230 H280 V230 H330 V252 H380 V230 H430 V230 H480 V252 H530 V252 H580 V252 H630 V252 H680 V252 H730 V252 H780 V252 H830" fill="none" stroke="#f5f5f5" stroke-width="1.8"/>
+<text x="40" y="287" fill="#f5f5f5" font-size="13" font-weight="600" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="start">out_valid</text>
+<path d="M130 292 V292 H180 V292 H230 V292 H280 V292 H330 V292 H380 V292 H430 V292 H480 V292 H530 V292 H580 V270 H630 V270 H680 V270 H730 V270 H780 V292 H830" fill="none" stroke="#f5f5f5" stroke-width="1.8"/>
+<text x="40" y="327" fill="#f5f5f5" font-size="13" font-weight="600" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="start">out_last</text>
+<path d="M130 332 V332 H180 V332 H230 V332 H280 V332 H330 V332 H380 V332 H430 V332 H480 V332 H530 V332 H580 V332 H630 V332 H680 V332 H730 V310 H780 V332 H830" fill="none" stroke="#f5f5f5" stroke-width="1.8"/>
+<text x="205" y="356" fill="#f08a59" font-size="12" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">1</text>
+<text x="355" y="356" fill="#f5f5f5" font-size="12" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">2</text>
+<text x="505" y="356" fill="#f5f5f5" font-size="12" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">3</text>
+<text x="680" y="356" fill="#f5f5f5" font-size="12" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">4</text>
+<text x="205" y="374" fill="#b3bccc" font-size="11" font-weight="400" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">start</text>
+<text x="355" y="374" fill="#b3bccc" font-size="11" font-weight="400" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">input, gaps allowed</text>
+<text x="505" y="374" fill="#b3bccc" font-size="11" font-weight="400" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">work</text>
+<text x="680" y="374" fill="#b3bccc" font-size="11" font-weight="400" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">output</text>
+</svg>

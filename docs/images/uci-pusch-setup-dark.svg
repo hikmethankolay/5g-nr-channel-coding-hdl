@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="912" height="280" viewBox="0 0 912 280" role="img" aria-labelledby="uci-pusch-setup-dark-title uci-pusch-setup-dark-desc">
+<title id="uci-pusch-setup-dark-title">Setup core for control information on PUSCH</title>
+<desc id="uci-pusch-setup-dark-desc">The resource elements are added up, limits and demand of each information type are computed, and the smaller value wins.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#bfc0c0"/></marker><marker id="arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#f08a59"/></marker></defs>
+<rect width="912" height="280" rx="8" fill="#2d3142"/>
+<path d="M232 64 L296 64" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M424 64 L504 64" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M232 176 L296 176" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M424 160 L512 160 A8 8 0 0 0 520 152 L520 96" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M664 64 L728 64" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M648 96 L648 152 A8 8 0 0 0 656 160 L728 160" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<text x="464" y="54" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">limit</text>
+<rect x="40" y="32" width="192" height="64" rx="6" fill="#363e55" stroke="#8fb4ea"/>
+<text x="136" y="69" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Elements per symbol</text>
+<rect x="40" y="144" width="192" height="64" rx="6" fill="#363e55" stroke="#8fb4ea"/>
+<text x="136" y="172" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Payload sizes</text>
+<text x="136" y="190" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">beta, rate ...</text>
+<rect x="296" y="32" width="128" height="64" rx="6" fill="#2d3142" stroke="#f5f5f5"/>
+<text x="360" y="60" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Add them up</text>
+<text x="360" y="78" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">by symbol</text>
+<rect x="296" y="144" width="128" height="64" rx="6" fill="#2d3142" stroke="#f5f5f5"/>
+<text x="360" y="172" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Demand</text>
+<text x="360" y="190" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">of each type</text>
+<rect x="504" y="32" width="160" height="64" rx="6" fill="#413a44" stroke="#f08a59"/>
+<text x="584" y="60" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">The smaller one</text>
+<text x="584" y="78" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">limit or demand</text>
+<rect x="728" y="32" width="144" height="64" rx="6" fill="#363e55" stroke="#8fb4ea"/>
+<text x="800" y="60" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Q&#x27;</text>
+<text x="800" y="78" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">elements per type</text>
+<rect x="728" y="144" width="144" height="64" rx="6" fill="#363e55" stroke="#8fb4ea"/>
+<text x="800" y="172" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Coded bits</text>
+<text x="800" y="190" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">E and G</text>
+<path d="M40 244 H872" fill="none" stroke="#6b7186" stroke-width="1"/>
+<rect x="40" y="254" width="16" height="12" rx="2" fill="#2d3142" stroke="#f5f5f5"/>
+<text x="62" y="264" fill="#b3bccc" font-size="11" font-weight="400" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="start">processing step</text>
+<rect x="179.7" y="254" width="16" height="12" rx="2" fill="#363e55" stroke="#8fb4ea"/>
+<text x="201.7" y="264" fill="#b3bccc" font-size="11" font-weight="400" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="start">input or output</text>
+<rect x="319.4" y="254" width="16" height="12" rx="2" fill="#413a44" stroke="#f08a59"/>
+<text x="341.4" y="264" fill="#b3bccc" font-size="11" font-weight="400" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="start">the main part</text>
+</svg>

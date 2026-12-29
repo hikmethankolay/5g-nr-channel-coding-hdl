@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="392" viewBox="0 0 1040 392" role="img" aria-labelledby="dci-crc-light-title dci-crc-light-desc">
+<title id="dci-crc-light-title">DCI checksum core</title>
+<desc id="dci-crc-light-desc">The payload passes through while the checksum is computed. The RNTI is mixed into its last 16 bits.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#4f5d75"/></marker><marker id="arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#bf4520"/></marker></defs>
+<rect width="1040" height="392" rx="8" fill="#f5f5f5"/>
+<path d="M184 64 L648 64" fill="none" stroke="#4f5d75" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M168 96 L168 152 A8 8 0 0 0 176 160 L248 160" fill="none" stroke="#4f5d75" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M408 176 L472 176" fill="none" stroke="#4f5d75" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M528 256 L528 208" fill="none" stroke="#4f5d75" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M568 144 L568 88 A8 8 0 0 1 576 80 L648 80" fill="none" stroke="#4f5d75" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M792 64 L856 64" fill="none" stroke="#4f5d75" stroke-width="1.4" marker-end="url(#arrow)"/>
+<text x="416" y="54" fill="#5a6580" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">payload</text>
+<text x="608" y="98" fill="#5a6580" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">checksum</text>
+<rect x="40" y="32" width="144" height="64" rx="6" fill="#f5f5f5" stroke="#4f5d75" stroke-dasharray="5,4"/>
+<text x="112" y="60" fill="#2d3142" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Fields to bits</text>
+<text x="112" y="78" fill="#5a6580" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">field_packer_hdl</text>
+<rect x="248" y="144" width="160" height="64" rx="6" fill="#f1e7e4" stroke="#bf4520"/>
+<text x="328" y="172" fill="#2d3142" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">CRC24C register</text>
+<text x="328" y="190" fill="#5a6580" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">starts at 0x32E241</text>
+<rect x="472" y="144" width="112" height="64" rx="6" fill="#f5f5f5" stroke="#2d3142"/>
+<text x="528" y="181" fill="#2d3142" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">XOR</text>
+<rect x="472" y="256" width="112" height="64" rx="6" fill="#e5eaf3" stroke="#2e5aa8"/>
+<text x="528" y="284" fill="#2d3142" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">rnti</text>
+<text x="528" y="302" fill="#5a6580" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">16 bits</text>
+<rect x="648" y="32" width="144" height="64" rx="6" fill="#f5f5f5" stroke="#2d3142"/>
+<text x="720" y="69" fill="#2d3142" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Output select</text>
+<rect x="856" y="32" width="144" height="64" rx="6" fill="#f5f5f5" stroke="#4f5d75" stroke-dasharray="5,4"/>
+<text x="928" y="60" fill="#2d3142" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Polar encoder</text>
+<text x="928" y="78" fill="#5a6580" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">polar_encoder_hdl</text>
+<path d="M40 356 H1000" fill="none" stroke="#bfc0c0" stroke-width="1"/>
+<rect x="40" y="366" width="16" height="12" rx="2" fill="#f5f5f5" stroke="#2d3142"/>
+<text x="62" y="376" fill="#5a6580" font-size="11" font-weight="400" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="start">processing step</text>
+<rect x="179.7" y="366" width="16" height="12" rx="2" fill="#e5eaf3" stroke="#2e5aa8"/>
+<text x="201.7" y="376" fill="#5a6580" font-size="11" font-weight="400" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="start">input or output</text>
+<rect x="319.4" y="366" width="16" height="12" rx="2" fill="#f1e7e4" stroke="#bf4520"/>
+<text x="341.4" y="376" fill="#5a6580" font-size="11" font-weight="400" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="start">the main part</text>
+<rect x="446.34" y="366" width="16" height="12" rx="2" fill="#f5f5f5" stroke="#4f5d75" stroke-dasharray="3,2"/>
+<text x="468.34" y="376" fill="#5a6580" font-size="11" font-weight="400" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="start">outside this block</text>
+</svg>

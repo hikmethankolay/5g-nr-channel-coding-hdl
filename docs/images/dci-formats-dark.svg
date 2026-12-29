@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="280" viewBox="0 0 1120 280" role="img" aria-labelledby="dci-formats-dark-title dci-formats-dark-desc">
+<title id="dci-formats-dark-title">From a configuration to DCI bits</title>
+<desc id="dci-formats-dark-desc">A format function gives the field list. After size alignment, software or the field packer core turns it into bits.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#bfc0c0"/></marker><marker id="arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#f08a59"/></marker></defs>
+<rect width="1120" height="280" rx="8" fill="#2d3142"/>
+<path d="M184 64 L248 64" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M408 64 L520 64" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M664 64 L728 64" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M648 96 L648 152 A8 8 0 0 0 656 160 L728 160" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M168 144 L168 128 A8 8 0 0 1 176 120 L643 120 A5 5 0 0 1 653 120 L736 120 A8 8 0 0 0 744 112 L744 96" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M184 176 L728 176" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M888 64 L952 64" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M888 176 L952 176" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<text x="464" y="54" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">field list</text>
+<rect x="40" y="32" width="144" height="64" rx="6" fill="#363e55" stroke="#8fb4ea"/>
+<text x="112" y="60" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Configuration</text>
+<text x="112" y="78" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">struct</text>
+<rect x="248" y="32" width="160" height="64" rx="6" fill="#413a44" stroke="#f08a59"/>
+<text x="328" y="60" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Format function</text>
+<text x="328" y="78" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">dciFormatX_Y</text>
+<rect x="520" y="32" width="144" height="64" rx="6" fill="#2d3142" stroke="#f5f5f5"/>
+<text x="592" y="60" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Align the size</text>
+<text x="592" y="78" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">dciSizeAlign38212</text>
+<rect x="40" y="144" width="144" height="64" rx="6" fill="#363e55" stroke="#8fb4ea"/>
+<text x="112" y="181" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Field values</text>
+<rect x="728" y="32" width="160" height="64" rx="6" fill="#2d3142" stroke="#f5f5f5"/>
+<text x="808" y="60" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Bits in MATLAB</text>
+<text x="808" y="78" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">packFields38212</text>
+<rect x="728" y="144" width="160" height="64" rx="6" fill="#2d3142" stroke="#f5f5f5"/>
+<text x="808" y="172" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Bits in hardware</text>
+<text x="808" y="190" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">field_packer_hdl</text>
+<rect x="952" y="32" width="128" height="64" rx="6" fill="#2d3142" stroke="#f5f5f5"/>
+<text x="1016" y="60" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Add checksum</text>
+<text x="1016" y="78" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">dciCrc38212</text>
+<rect x="952" y="144" width="128" height="64" rx="6" fill="#2d3142" stroke="#f5f5f5"/>
+<text x="1016" y="172" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Add checksum</text>
+<text x="1016" y="190" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">dci_crc_hdl</text>
+<path d="M40 244 H1080" fill="none" stroke="#6b7186" stroke-width="1"/>
+<rect x="40" y="254" width="16" height="12" rx="2" fill="#2d3142" stroke="#f5f5f5"/>
+<text x="62" y="264" fill="#b3bccc" font-size="11" font-weight="400" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="start">processing step</text>
+<rect x="179.7" y="254" width="16" height="12" rx="2" fill="#363e55" stroke="#8fb4ea"/>
+<text x="201.7" y="264" fill="#b3bccc" font-size="11" font-weight="400" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="start">input or output</text>
+<rect x="319.4" y="254" width="16" height="12" rx="2" fill="#413a44" stroke="#f08a59"/>
+<text x="341.4" y="264" fill="#b3bccc" font-size="11" font-weight="400" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="start">the main part</text>
+</svg>

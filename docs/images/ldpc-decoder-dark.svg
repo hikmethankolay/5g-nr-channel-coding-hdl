@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1056" height="392" viewBox="0 0 1056 392" role="img" aria-labelledby="ldpc-decoder-dark-title ldpc-decoder-dark-desc">
+<title id="ldpc-decoder-dark-title">LDPC decoder core</title>
+<desc id="ldpc-decoder-dark-desc">For each layer the old message is subtracted, the smallest values are found, and the improved values are written back.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#bfc0c0"/></marker><marker id="arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#f08a59"/></marker></defs>
+<rect width="1056" height="392" rx="8" fill="#2d3142"/>
+<path d="M152 176 L216 176" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M360 80 L432 80 A8 8 0 0 1 440 88 L440 144" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M360 176 L424 176" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M536 176 L600 176" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M680 96 L680 144" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M760 176 L824 176" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M920 208 L920 256" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M744 208 L744 264 A8 8 0 0 0 752 272 L824 272" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M824 288 L352 288 A8 8 0 0 1 344 280 L344 208" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M840 256 L840 232 A8 8 0 0 0 832 224 L792 224 A8 8 0 0 1 784 216 L784 181 A5 5 0 0 1 784 171 L784 88 A8 8 0 0 0 776 80 L760 80" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M232 208 L232 264 A8 8 0 0 1 224 272 L152 272" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<text x="400" y="70" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">shift</text>
+<text x="784" y="262" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">Q</text>
+<text x="584" y="278" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">new L</text>
+<text x="812.05" y="127.2" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">new R</text>
+<rect x="40" y="144" width="112" height="64" rx="6" fill="#363e55" stroke="#8fb4ea"/>
+<text x="96" y="181" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">llr</text>
+<rect x="216" y="144" width="144" height="64" rx="6" fill="#40465d" stroke="#bfc0c0"/>
+<text x="288" y="172" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Value memory L</text>
+<text x="288" y="190" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">68 columns</text>
+<rect x="216" y="32" width="144" height="64" rx="6" fill="#40465d" stroke="#bfc0c0"/>
+<text x="288" y="60" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Table</text>
+<text x="288" y="78" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">column, shift</text>
+<rect x="424" y="144" width="112" height="64" rx="6" fill="#2d3142" stroke="#f5f5f5"/>
+<text x="480" y="172" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Rotator</text>
+<text x="480" y="190" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">384 values</text>
+<rect x="600" y="144" width="160" height="64" rx="6" fill="#2d3142" stroke="#f5f5f5"/>
+<text x="680" y="181" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Q = L - R</text>
+<rect x="824" y="144" width="192" height="64" rx="6" fill="#413a44" stroke="#f08a59"/>
+<text x="920" y="172" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Find minimum</text>
+<text x="920" y="190" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">min1, min2, sign</text>
+<rect x="824" y="256" width="192" height="64" rx="6" fill="#2d3142" stroke="#f5f5f5"/>
+<text x="920" y="284" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Update</text>
+<text x="920" y="302" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">R = 3/4 min, L = Q + R</text>
+<rect x="600" y="32" width="160" height="64" rx="6" fill="#40465d" stroke="#bfc0c0"/>
+<text x="680" y="60" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Message memory R</text>
+<text x="680" y="78" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">316 entries</text>
+<rect x="40" y="256" width="112" height="64" rx="6" fill="#363e55" stroke="#8fb4ea"/>
+<text x="96" y="293" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">out_bit</text>
+<path d="M40 356 H1016" fill="none" stroke="#6b7186" stroke-width="1"/>
+<rect x="40" y="366" width="16" height="12" rx="2" fill="#2d3142" stroke="#f5f5f5"/>
+<text x="62" y="376" fill="#b3bccc" font-size="11" font-weight="400" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="start">processing step</text>
+<rect x="179.7" y="366" width="16" height="12" rx="2" fill="#40465d" stroke="#bfc0c0"/>
+<text x="201.7" y="376" fill="#b3bccc" font-size="11" font-weight="400" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="start">memory or table</text>
+<rect x="319.4" y="366" width="16" height="12" rx="2" fill="#363e55" stroke="#8fb4ea"/>
+<text x="341.4" y="376" fill="#b3bccc" font-size="11" font-weight="400" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="start">input or output</text>
+<rect x="459.1" y="366" width="16" height="12" rx="2" fill="#413a44" stroke="#f08a59"/>
+<text x="481.1" y="376" fill="#b3bccc" font-size="11" font-weight="400" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="start">the main part</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="352" viewBox="0 0 768 352" role="img" aria-labelledby="where-to-start-dark-title where-to-start-dark-desc">
+<title id="where-to-start-dark-title">Where to start</title>
+<desc id="where-to-start-dark-desc">Verilog users copy a folder of rtl, model users need only MATLAB, and developers build and test the cores.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#bfc0c0"/></marker><marker id="arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#f08a59"/></marker></defs>
+<rect width="768" height="352" rx="8" fill="#2d3142"/>
+<path d="M200 144 L200 88 A8 8 0 0 1 208 80 L280 80" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M216 176 L280 176" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M200 208 L200 264 A8 8 0 0 0 208 272 L280 272" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M488 64 L552 64" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M488 176 L552 176" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M488 288 L552 288" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<rect x="40" y="144" width="176" height="64" rx="6" fill="#413a44" stroke="#f08a59"/>
+<text x="128" y="172" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">What do you want?</text>
+<text x="128" y="190" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">choose one path</text>
+<rect x="280" y="32" width="208" height="64" rx="6" fill="#2d3142" stroke="#f5f5f5"/>
+<text x="384" y="60" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Use a core in an FPGA</text>
+<text x="384" y="78" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">no MATLAB needed</text>
+<rect x="280" y="144" width="208" height="64" rx="6" fill="#2d3142" stroke="#f5f5f5"/>
+<text x="384" y="172" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Understand the coding</text>
+<text x="384" y="190" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">MATLAB only</text>
+<rect x="280" y="256" width="208" height="64" rx="6" fill="#2d3142" stroke="#f5f5f5"/>
+<text x="384" y="284" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Change or add a block</text>
+<text x="384" y="302" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">all tools</text>
+<rect x="552" y="32" width="176" height="64" rx="6" fill="#363e55" stroke="#8fb4ea"/>
+<text x="640" y="60" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Step 6</text>
+<text x="640" y="78" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">copy a folder of rtl/</text>
+<rect x="552" y="144" width="176" height="64" rx="6" fill="#363e55" stroke="#8fb4ea"/>
+<text x="640" y="172" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Step 3</text>
+<text x="640" y="190" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">run a model</text>
+<rect x="552" y="256" width="176" height="64" rx="6" fill="#363e55" stroke="#8fb4ea"/>
+<text x="640" y="284" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Steps 4 and 5</text>
+<text x="640" y="302" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">build, then test</text>
+</svg>

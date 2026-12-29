@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="928" height="280" viewBox="0 0 928 280" role="img" aria-labelledby="pucch-setup-dark-title pucch-setup-dark-desc">
+<title id="pucch-setup-dark-title">PUCCH setup core</title>
+<desc id="pucch-setup-dark-desc">The size of the PUCCH gives the coded bits, the code rate gives the share of the first sequence, and a table gives the order of the symbols.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#bfc0c0"/></marker><marker id="arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#f08a59"/></marker></defs>
+<rect width="928" height="280" rx="8" fill="#2d3142"/>
+<path d="M200 64 L264 64" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M408 64 L472 64" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M200 160 L440 160 A8 8 0 0 0 448 152 L448 88 A8 8 0 0 1 456 80 L472 80" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M648 64 L712 64" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M648 80 L680 80 A8 8 0 0 1 688 88 L688 152 A8 8 0 0 0 696 160 L712 160" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M648 176 L712 176" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<rect x="40" y="32" width="160" height="64" rx="6" fill="#363e55" stroke="#8fb4ea"/>
+<text x="120" y="60" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Format, symbols</text>
+<text x="120" y="78" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">blocks, spreading</text>
+<rect x="40" y="144" width="160" height="64" rx="6" fill="#363e55" stroke="#8fb4ea"/>
+<text x="120" y="181" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">A1, code rate</text>
+<rect x="264" y="32" width="144" height="64" rx="6" fill="#2d3142" stroke="#f5f5f5"/>
+<text x="336" y="60" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">All coded bits</text>
+<text x="336" y="78" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">E_tot</text>
+<rect x="472" y="32" width="176" height="64" rx="6" fill="#413a44" stroke="#f08a59"/>
+<text x="560" y="60" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Split</text>
+<text x="560" y="78" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">first sequence, rest</text>
+<rect x="472" y="144" width="176" height="64" rx="6" fill="#40465d" stroke="#bfc0c0"/>
+<text x="560" y="172" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Symbol sets</text>
+<text x="560" y="190" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">clause 6.3.1.6</text>
+<rect x="712" y="32" width="176" height="64" rx="6" fill="#363e55" stroke="#8fb4ea"/>
+<text x="800" y="69" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">E1 and E2</text>
+<rect x="712" y="144" width="176" height="64" rx="6" fill="#363e55" stroke="#8fb4ea"/>
+<text x="800" y="172" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">One row per symbol</text>
+<text x="800" y="190" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">for ulsch_mux_hdl</text>
+<path d="M40 244 H888" fill="none" stroke="#6b7186" stroke-width="1"/>
+<rect x="40" y="254" width="16" height="12" rx="2" fill="#2d3142" stroke="#f5f5f5"/>
+<text x="62" y="264" fill="#b3bccc" font-size="11" font-weight="400" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="start">processing step</text>
+<rect x="179.7" y="254" width="16" height="12" rx="2" fill="#40465d" stroke="#bfc0c0"/>
+<text x="201.7" y="264" fill="#b3bccc" font-size="11" font-weight="400" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="start">memory or table</text>
+<rect x="319.4" y="254" width="16" height="12" rx="2" fill="#363e55" stroke="#8fb4ea"/>
+<text x="341.4" y="264" fill="#b3bccc" font-size="11" font-weight="400" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="start">input or output</text>
+<rect x="459.1" y="254" width="16" height="12" rx="2" fill="#413a44" stroke="#f08a59"/>
+<text x="481.1" y="264" fill="#b3bccc" font-size="11" font-weight="400" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="start">the main part</text>
+</svg>

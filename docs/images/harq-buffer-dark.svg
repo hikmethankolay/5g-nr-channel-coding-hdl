@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="848" height="280" viewBox="0 0 848 280" role="img" aria-labelledby="harq-buffer-dark-title harq-buffer-dark-desc">
+<title id="harq-buffer-dark-title">HARQ buffer core</title>
+<desc id="harq-buffer-dark-desc">New soft values are added to the stored ones of the same code block and go to the memory and to the decoder.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#bfc0c0"/></marker><marker id="arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#f08a59"/></marker></defs>
+<rect width="848" height="280" rx="8" fill="#2d3142"/>
+<path d="M152 64 L216 64" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M360 64 L456 64" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M600 64 L664 64" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M528 96 L528 144" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M512 144 L512 96" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M360 176 L456 176" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<text x="549.23" y="124" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">sum</text>
+<text x="490.77" y="124" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">old</text>
+<text x="408" y="166" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">address</text>
+<rect x="40" y="32" width="112" height="64" rx="6" fill="#363e55" stroke="#8fb4ea"/>
+<text x="96" y="69" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Soft bits</text>
+<rect x="216" y="32" width="144" height="64" rx="6" fill="#2d3142" stroke="#bfc0c0" stroke-dasharray="5,4"/>
+<text x="288" y="60" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Rate recovery</text>
+<text x="288" y="78" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">keep = 0</text>
+<rect x="456" y="32" width="144" height="64" rx="6" fill="#413a44" stroke="#f08a59"/>
+<text x="528" y="60" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Add and limit</text>
+<text x="528" y="78" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">-31 to 31</text>
+<rect x="664" y="32" width="144" height="64" rx="6" fill="#2d3142" stroke="#bfc0c0" stroke-dasharray="5,4"/>
+<text x="736" y="60" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">LDPC decoder</text>
+<text x="736" y="78" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">ldpc_decoder_hdl</text>
+<rect x="216" y="144" width="144" height="64" rx="6" fill="#363e55" stroke="#8fb4ea"/>
+<text x="288" y="172" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">base</text>
+<text x="288" y="190" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">counts up</text>
+<rect x="456" y="144" width="144" height="64" rx="6" fill="#40465d" stroke="#bfc0c0"/>
+<text x="528" y="172" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Soft memory</text>
+<text x="528" y="190" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">2^18 values</text>
+<path d="M40 244 H808" fill="none" stroke="#6b7186" stroke-width="1"/>
+<rect x="40" y="254" width="16" height="12" rx="2" fill="#40465d" stroke="#bfc0c0"/>
+<text x="62" y="264" fill="#b3bccc" font-size="11" font-weight="400" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="start">memory or table</text>
+<rect x="179.7" y="254" width="16" height="12" rx="2" fill="#363e55" stroke="#8fb4ea"/>
+<text x="201.7" y="264" fill="#b3bccc" font-size="11" font-weight="400" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="start">input or output</text>
+<rect x="319.4" y="254" width="16" height="12" rx="2" fill="#413a44" stroke="#f08a59"/>
+<text x="341.4" y="264" fill="#b3bccc" font-size="11" font-weight="400" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="start">the main part</text>
+<rect x="446.34" y="254" width="16" height="12" rx="2" fill="#2d3142" stroke="#bfc0c0" stroke-dasharray="3,2"/>
+<text x="468.34" y="264" fill="#b3bccc" font-size="11" font-weight="400" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="start">outside this block</text>
+</svg>

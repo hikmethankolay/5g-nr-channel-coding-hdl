@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="912" height="280" viewBox="0 0 912 280" role="img" aria-labelledby="polar-ratematch-dark-title polar-ratematch-dark-desc">
+<title id="polar-ratematch-dark-title">Polar rate matching core</title>
+<desc id="polar-ratematch-dark-desc">The coded bits are stored and read again in the order of two interleavers.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#bfc0c0"/></marker><marker id="arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#f08a59"/></marker></defs>
+<rect width="912" height="280" rx="8" fill="#2d3142"/>
+<path d="M152 64 L216 64" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M376 64 L440 64" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M728 176 L664 176" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M440 176 L376 176" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M296 144 L296 96" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<text x="330.87" y="124" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">address</text>
+<rect x="40" y="32" width="112" height="64" rx="6" fill="#363e55" stroke="#8fb4ea"/>
+<text x="96" y="69" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">in_bit</text>
+<rect x="216" y="32" width="160" height="64" rx="6" fill="#40465d" stroke="#bfc0c0"/>
+<text x="296" y="60" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Bit memory</text>
+<text x="296" y="78" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">1024 bits</text>
+<rect x="440" y="32" width="224" height="64" rx="6" fill="#363e55" stroke="#8fb4ea"/>
+<text x="552" y="69" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">out_bit</text>
+<rect x="728" y="144" width="144" height="64" rx="6" fill="#363e55" stroke="#8fb4ea"/>
+<text x="800" y="172" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">k, e</text>
+<text x="800" y="190" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">code length, mode</text>
+<rect x="440" y="144" width="224" height="64" rx="6" fill="#413a44" stroke="#f08a59"/>
+<text x="552" y="172" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Position in the triangle</text>
+<text x="552" y="190" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">plus offset, modulo N</text>
+<rect x="216" y="144" width="160" height="64" rx="6" fill="#2d3142" stroke="#f5f5f5"/>
+<text x="296" y="172" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Sub-block order</text>
+<text x="296" y="190" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">J(n)</text>
+<path d="M40 244 H872" fill="none" stroke="#6b7186" stroke-width="1"/>
+<rect x="40" y="254" width="16" height="12" rx="2" fill="#2d3142" stroke="#f5f5f5"/>
+<text x="62" y="264" fill="#b3bccc" font-size="11" font-weight="400" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="start">processing step</text>
+<rect x="179.7" y="254" width="16" height="12" rx="2" fill="#40465d" stroke="#bfc0c0"/>
+<text x="201.7" y="264" fill="#b3bccc" font-size="11" font-weight="400" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="start">memory or table</text>
+<rect x="319.4" y="254" width="16" height="12" rx="2" fill="#363e55" stroke="#8fb4ea"/>
+<text x="341.4" y="264" fill="#b3bccc" font-size="11" font-weight="400" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="start">input or output</text>
+<rect x="459.1" y="254" width="16" height="12" rx="2" fill="#413a44" stroke="#f08a59"/>
+<text x="481.1" y="264" fill="#b3bccc" font-size="11" font-weight="400" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="start">the main part</text>
+</svg>

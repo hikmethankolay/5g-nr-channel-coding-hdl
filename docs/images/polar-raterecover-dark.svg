@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="816" height="280" viewBox="0 0 816 280" role="img" aria-labelledby="polar-raterecover-dark-title polar-raterecover-dark-desc">
+<title id="polar-raterecover-dark-title">Polar rate recovery core</title>
+<desc id="polar-raterecover-dark-desc">Received values are added at the position of their coded bit. Bits that were not sent start with 0 or +31.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#bfc0c0"/></marker><marker id="arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#f08a59"/></marker></defs>
+<rect width="816" height="280" rx="8" fill="#2d3142"/>
+<path d="M152 64 L216 64" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M360 64 L424 64" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M424 48 L360 48" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M600 64 L664 64" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M360 160 L392 160 A8 8 0 0 0 400 152 L400 88 A8 8 0 0 1 408 80 L424 80" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M512 144 L512 96" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<text x="379.2" y="82" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">new</text>
+<text x="392" y="38" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">old</text>
+<rect x="40" y="32" width="112" height="64" rx="6" fill="#363e55" stroke="#8fb4ea"/>
+<text x="96" y="69" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">in_soft</text>
+<rect x="216" y="32" width="144" height="64" rx="6" fill="#413a44" stroke="#f08a59"/>
+<text x="288" y="69" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Add and limit</text>
+<rect x="424" y="32" width="176" height="64" rx="6" fill="#40465d" stroke="#bfc0c0"/>
+<text x="512" y="60" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Soft memory</text>
+<text x="512" y="78" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">1024 values</text>
+<rect x="664" y="32" width="112" height="64" rx="6" fill="#363e55" stroke="#8fb4ea"/>
+<text x="720" y="69" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">out_soft</text>
+<rect x="216" y="144" width="144" height="64" rx="6" fill="#2d3142" stroke="#f5f5f5"/>
+<text x="288" y="172" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">First fill</text>
+<text x="288" y="190" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">0 or +31</text>
+<rect x="424" y="144" width="176" height="64" rx="6" fill="#2d3142" stroke="#f5f5f5"/>
+<text x="512" y="172" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Address of the bit</text>
+<text x="512" y="190" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">same as rate matching</text>
+<path d="M40 244 H776" fill="none" stroke="#6b7186" stroke-width="1"/>
+<rect x="40" y="254" width="16" height="12" rx="2" fill="#2d3142" stroke="#f5f5f5"/>
+<text x="62" y="264" fill="#b3bccc" font-size="11" font-weight="400" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="start">processing step</text>
+<rect x="179.7" y="254" width="16" height="12" rx="2" fill="#40465d" stroke="#bfc0c0"/>
+<text x="201.7" y="264" fill="#b3bccc" font-size="11" font-weight="400" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="start">memory or table</text>
+<rect x="319.4" y="254" width="16" height="12" rx="2" fill="#363e55" stroke="#8fb4ea"/>
+<text x="341.4" y="264" fill="#b3bccc" font-size="11" font-weight="400" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="start">input or output</text>
+<rect x="459.1" y="254" width="16" height="12" rx="2" fill="#413a44" stroke="#f08a59"/>
+<text x="481.1" y="264" fill="#b3bccc" font-size="11" font-weight="400" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="start">the main part</text>
+</svg>

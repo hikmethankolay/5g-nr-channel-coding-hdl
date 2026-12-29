@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="816" height="280" viewBox="0 0 816 280" role="img" aria-labelledby="uci-segmentation-dark-title uci-segmentation-dark-desc">
+<title id="uci-segmentation-dark-title">Uplink control segmentation core</title>
+<desc id="uci-segmentation-dark-desc">A zero is put in front if the length is odd. Then each block gets its checksum.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#bfc0c0"/></marker><marker id="arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#f08a59"/></marker></defs>
+<rect width="816" height="280" rx="8" fill="#2d3142"/>
+<path d="M184 64 L248 64" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M184 160 L216 160 A8 8 0 0 0 224 152 L224 88 A8 8 0 0 1 232 80 L248 80" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M320 96 L320 144" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M304 144 L304 96" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M392 64 L456 64" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M568 64 L632 64" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<rect x="40" y="32" width="144" height="64" rx="6" fill="#363e55" stroke="#8fb4ea"/>
+<text x="112" y="69" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">in_bit</text>
+<rect x="40" y="144" width="144" height="64" rx="6" fill="#2d3142" stroke="#f5f5f5"/>
+<text x="112" y="172" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Zero in front</text>
+<text x="112" y="190" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">odd length</text>
+<rect x="248" y="32" width="144" height="64" rx="6" fill="#2d3142" stroke="#f5f5f5"/>
+<text x="320" y="69" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Select</text>
+<rect x="248" y="144" width="144" height="64" rx="6" fill="#413a44" stroke="#f08a59"/>
+<text x="320" y="181" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">CRC6 or CRC11</text>
+<rect x="456" y="32" width="112" height="64" rx="6" fill="#363e55" stroke="#8fb4ea"/>
+<text x="512" y="69" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">out_bit</text>
+<rect x="632" y="32" width="144" height="64" rx="6" fill="#2d3142" stroke="#bfc0c0" stroke-dasharray="5,4"/>
+<text x="704" y="69" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Polar encoder</text>
+<path d="M40 244 H776" fill="none" stroke="#6b7186" stroke-width="1"/>
+<rect x="40" y="254" width="16" height="12" rx="2" fill="#2d3142" stroke="#f5f5f5"/>
+<text x="62" y="264" fill="#b3bccc" font-size="11" font-weight="400" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="start">processing step</text>
+<rect x="179.7" y="254" width="16" height="12" rx="2" fill="#363e55" stroke="#8fb4ea"/>
+<text x="201.7" y="264" fill="#b3bccc" font-size="11" font-weight="400" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="start">input or output</text>
+<rect x="319.4" y="254" width="16" height="12" rx="2" fill="#413a44" stroke="#f08a59"/>
+<text x="341.4" y="264" fill="#b3bccc" font-size="11" font-weight="400" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="start">the main part</text>
+<rect x="446.34" y="254" width="16" height="12" rx="2" fill="#2d3142" stroke="#bfc0c0" stroke-dasharray="3,2"/>
+<text x="468.34" y="264" fill="#b3bccc" font-size="11" font-weight="400" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="start">outside this block</text>
+</svg>

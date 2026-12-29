@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="848" height="392" viewBox="0 0 848 392" role="img" aria-labelledby="small-block-decoder-dark-title small-block-decoder-dark-desc">
+<title id="small-block-decoder-dark-title">Small block decoder core</title>
+<desc id="small-block-decoder-dark-desc">All possible messages are compared with the received values. The one with the largest sum wins.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#bfc0c0"/></marker><marker id="arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#f08a59"/></marker></defs>
+<rect width="848" height="392" rx="8" fill="#2d3142"/>
+<path d="M184 64 L248 64" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M392 64 L456 64" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M584 64 L648 64" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M728 96 L728 144" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M728 208 L728 256" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M184 176 L248 176" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M392 160 L464 160 A8 8 0 0 0 472 152 L472 96" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<rect x="40" y="32" width="144" height="64" rx="6" fill="#363e55" stroke="#8fb4ea"/>
+<text x="112" y="69" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">in_llr</text>
+<rect x="248" y="32" width="144" height="64" rx="6" fill="#40465d" stroke="#bfc0c0"/>
+<text x="320" y="60" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Accumulators</text>
+<text x="320" y="78" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">32 values</text>
+<rect x="456" y="32" width="128" height="64" rx="6" fill="#2d3142" stroke="#f5f5f5"/>
+<text x="520" y="60" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Change signs</text>
+<text x="520" y="78" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">by code bit</text>
+<rect x="648" y="32" width="160" height="64" rx="6" fill="#2d3142" stroke="#f5f5f5"/>
+<text x="728" y="60" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Adder tree</text>
+<text x="728" y="78" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">5 stages</text>
+<rect x="648" y="144" width="160" height="64" rx="6" fill="#413a44" stroke="#f08a59"/>
+<text x="728" y="181" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Keep the largest</text>
+<rect x="648" y="256" width="160" height="64" rx="6" fill="#363e55" stroke="#8fb4ea"/>
+<text x="728" y="293" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">out_bit</text>
+<rect x="40" y="144" width="144" height="64" rx="6" fill="#2d3142" stroke="#f5f5f5"/>
+<text x="112" y="172" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Count messages</text>
+<text x="112" y="190" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">0 to 2^K - 1</text>
+<rect x="248" y="144" width="144" height="64" rx="6" fill="#2d3142" stroke="#f5f5f5"/>
+<text x="320" y="172" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Code word</text>
+<text x="320" y="190" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">of this message</text>
+<path d="M40 356 H808" fill="none" stroke="#6b7186" stroke-width="1"/>
+<rect x="40" y="366" width="16" height="12" rx="2" fill="#2d3142" stroke="#f5f5f5"/>
+<text x="62" y="376" fill="#b3bccc" font-size="11" font-weight="400" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="start">processing step</text>
+<rect x="179.7" y="366" width="16" height="12" rx="2" fill="#40465d" stroke="#bfc0c0"/>
+<text x="201.7" y="376" fill="#b3bccc" font-size="11" font-weight="400" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="start">memory or table</text>
+<rect x="319.4" y="366" width="16" height="12" rx="2" fill="#363e55" stroke="#8fb4ea"/>
+<text x="341.4" y="376" fill="#b3bccc" font-size="11" font-weight="400" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="start">input or output</text>
+<rect x="459.1" y="366" width="16" height="12" rx="2" fill="#413a44" stroke="#f08a59"/>
+<text x="481.1" y="376" fill="#b3bccc" font-size="11" font-weight="400" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="start">the main part</text>
+</svg>

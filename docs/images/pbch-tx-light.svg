@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="848" height="280" viewBox="0 0 848 280" role="img" aria-labelledby="pbch-tx-light-title pbch-tx-light-desc">
+<title id="pbch-tx-light-title">PBCH payload core</title>
+<desc id="pbch-tx-light-desc">Message and timing bits are read in the order of the table, scrambled and protected with a checksum.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#4f5d75"/></marker><marker id="arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#bf4520"/></marker></defs>
+<rect width="848" height="280" rx="8" fill="#f5f5f5"/>
+<path d="M168 64 L232 64" fill="none" stroke="#4f5d75" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M168 160 L200 160 A8 8 0 0 0 208 152 L208 88 A8 8 0 0 1 216 80 L232 80" fill="none" stroke="#4f5d75" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M392 64 L520 64" fill="none" stroke="#4f5d75" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M392 160 L528 160 A8 8 0 0 0 536 152 L536 96" fill="none" stroke="#4f5d75" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M632 64 L696 64" fill="none" stroke="#4f5d75" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M616 96 L616 152 A8 8 0 0 0 624 160 L696 160" fill="none" stroke="#4f5d75" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M752 144 L752 96" fill="none" stroke="#4f5d75" stroke-width="1.4" marker-end="url(#arrow)"/>
+<text x="456" y="54" fill="#5a6580" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">table order</text>
+<rect x="40" y="32" width="128" height="64" rx="6" fill="#e5eaf3" stroke="#2e5aa8"/>
+<text x="104" y="60" fill="#2d3142" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Message</text>
+<text x="104" y="78" fill="#5a6580" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">24 bits</text>
+<rect x="40" y="144" width="128" height="64" rx="6" fill="#e5eaf3" stroke="#2e5aa8"/>
+<text x="104" y="172" fill="#2d3142" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Timing</text>
+<text x="104" y="190" fill="#5a6580" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">sfn, hrf, ext</text>
+<rect x="232" y="32" width="160" height="64" rx="6" fill="#e4e6ea" stroke="#4f5d75"/>
+<text x="312" y="60" fill="#2d3142" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Payload register</text>
+<text x="312" y="78" fill="#5a6580" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">32 bits</text>
+<rect x="520" y="32" width="112" height="64" rx="6" fill="#f1e7e4" stroke="#bf4520"/>
+<text x="576" y="69" fill="#2d3142" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">XOR</text>
+<rect x="232" y="144" width="160" height="64" rx="6" fill="#f5f5f5" stroke="#2d3142"/>
+<text x="312" y="172" fill="#2d3142" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Gold sequence</text>
+<text x="312" y="190" fill="#5a6580" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">seed ncellid</text>
+<rect x="696" y="144" width="112" height="64" rx="6" fill="#f5f5f5" stroke="#2d3142"/>
+<text x="752" y="181" fill="#2d3142" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">CRC24C</text>
+<rect x="696" y="32" width="112" height="64" rx="6" fill="#e5eaf3" stroke="#2e5aa8"/>
+<text x="752" y="60" fill="#2d3142" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">out_bit</text>
+<text x="752" y="78" fill="#5a6580" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">32 + 24 bits</text>
+<path d="M40 244 H808" fill="none" stroke="#bfc0c0" stroke-width="1"/>
+<rect x="40" y="254" width="16" height="12" rx="2" fill="#f5f5f5" stroke="#2d3142"/>
+<text x="62" y="264" fill="#5a6580" font-size="11" font-weight="400" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="start">processing step</text>
+<rect x="179.7" y="254" width="16" height="12" rx="2" fill="#e4e6ea" stroke="#4f5d75"/>
+<text x="201.7" y="264" fill="#5a6580" font-size="11" font-weight="400" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="start">memory or table</text>
+<rect x="319.4" y="254" width="16" height="12" rx="2" fill="#e5eaf3" stroke="#2e5aa8"/>
+<text x="341.4" y="264" fill="#5a6580" font-size="11" font-weight="400" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="start">input or output</text>
+<rect x="459.1" y="254" width="16" height="12" rx="2" fill="#f1e7e4" stroke="#bf4520"/>
+<text x="481.1" y="264" fill="#5a6580" font-size="11" font-weight="400" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="start">the main part</text>
+</svg>

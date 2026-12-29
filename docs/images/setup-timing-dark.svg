@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="252" viewBox="0 0 760 252" role="img" aria-labelledby="setup-timing-dark-title setup-timing-dark-desc">
+<title id="setup-timing-dark-title">One configuration through a setup core</title>
+<desc id="setup-timing-dark-desc">After start the core computes. Done marks the result. Cores with rows then show one row at a time, and next takes it.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#bfc0c0"/></marker><marker id="arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#f08a59"/></marker></defs>
+<rect width="760" height="252" rx="8" fill="#2d3142"/>
+<text x="40" y="48" fill="#f5f5f5" font-size="13" font-weight="600" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="start">start</text>
+<path d="M130 52 H174 V32 H218 V52 H702" fill="none" stroke="#f08a59" stroke-width="1.8"/>
+<text x="40" y="84" fill="#f5f5f5" font-size="13" font-weight="600" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="start">done</text>
+<path d="M130 88 H394 V68 H438 V88 H702" fill="none" stroke="#f5f5f5" stroke-width="1.8"/>
+<text x="40" y="120" fill="#f5f5f5" font-size="13" font-weight="600" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="start">out_valid</text>
+<path d="M130 124 H394 V104 H614 V124 H702" fill="none" stroke="#f5f5f5" stroke-width="1.8"/>
+<text x="40" y="156" fill="#f5f5f5" font-size="13" font-weight="600" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="start">next</text>
+<path d="M130 160 H438 V140 H482 V160 H526 V140 H614 V160 H702" fill="none" stroke="#f5f5f5" stroke-width="1.8"/>
+<text x="40" y="192" fill="#f5f5f5" font-size="13" font-weight="600" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="start">out_last</text>
+<path d="M130 196 H570 V176 H614 V196 H702" fill="none" stroke="#f5f5f5" stroke-width="1.8"/>
+<text x="196" y="228" fill="#b3bccc" font-size="11" font-weight="400" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">values taken</text>
+<text x="306" y="228" fill="#b3bccc" font-size="11" font-weight="400" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">computing</text>
+<text x="526" y="228" fill="#b3bccc" font-size="11" font-weight="400" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">rows</text>
+</svg>

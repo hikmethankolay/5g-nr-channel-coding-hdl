@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1008" height="280" viewBox="0 0 1008 280" role="img" aria-labelledby="sch-setup-dark-title sch-setup-dark-desc">
+<title id="sch-setup-dark-title">LDPC setup core</title>
+<desc id="sch-setup-dark-desc">From size, rate and coded bits the core finds the base graph, the code blocks, the lifting size and the rate matching ports of each block.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#bfc0c0"/></marker><marker id="arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#f08a59"/></marker></defs>
+<rect width="1008" height="280" rx="8" fill="#2d3142"/>
+<path d="M216 64 L280 64" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M440 64 L504 64" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M712 64 L776 64" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M608 96 L608 144" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M712 176 L776 176" fill="none" stroke="#bfc0c0" stroke-width="1.4" marker-end="url(#arrow)"/>
+<rect x="40" y="32" width="176" height="64" rx="6" fill="#363e55" stroke="#8fb4ea"/>
+<text x="128" y="60" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Scheduling values</text>
+<text x="128" y="78" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">A, G, rate, rv ...</text>
+<rect x="280" y="32" width="160" height="64" rx="6" fill="#2d3142" stroke="#f5f5f5"/>
+<text x="360" y="60" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Cut into blocks</text>
+<text x="360" y="78" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">base graph, C, K&#x27;</text>
+<rect x="504" y="32" width="208" height="64" rx="6" fill="#413a44" stroke="#f08a59"/>
+<text x="608" y="60" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Find the lifting size</text>
+<text x="608" y="78" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">Kb x Zc &gt;= K&#x27;</text>
+<rect x="504" y="144" width="208" height="64" rx="6" fill="#2d3142" stroke="#f5f5f5"/>
+<text x="608" y="172" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Rate matching values</text>
+<text x="608" y="190" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">E, start, step</text>
+<rect x="776" y="32" width="192" height="64" rx="6" fill="#363e55" stroke="#8fb4ea"/>
+<text x="872" y="60" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Ports for all blocks</text>
+<text x="872" y="78" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">bg2, zc, k, c</text>
+<rect x="776" y="144" width="192" height="64" rx="6" fill="#363e55" stroke="#8fb4ea"/>
+<text x="872" y="172" fill="#f5f5f5" font-size="14" font-weight="600" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">One row per block</text>
+<text x="872" y="190" fill="#b3bccc" font-size="11" font-weight="400" font-family="'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" text-anchor="middle">n, first, step, e</text>
+<path d="M40 244 H968" fill="none" stroke="#6b7186" stroke-width="1"/>
+<rect x="40" y="254" width="16" height="12" rx="2" fill="#2d3142" stroke="#f5f5f5"/>
+<text x="62" y="264" fill="#b3bccc" font-size="11" font-weight="400" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="start">processing step</text>
+<rect x="179.7" y="254" width="16" height="12" rx="2" fill="#363e55" stroke="#8fb4ea"/>
+<text x="201.7" y="264" fill="#b3bccc" font-size="11" font-weight="400" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="start">input or output</text>
+<rect x="319.4" y="254" width="16" height="12" rx="2" fill="#413a44" stroke="#f08a59"/>
+<text x="341.4" y="264" fill="#b3bccc" font-size="11" font-weight="400" font-family="Geist, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="start">the main part</text>
+</svg>
