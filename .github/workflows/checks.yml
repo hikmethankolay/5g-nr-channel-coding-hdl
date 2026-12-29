@@ -20,13 +20,16 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - run: sudo apt-get update && sudo apt-get install -y --no-install-recommends verilator
       - name: Check every core with Verilator
+        env:
+          # v5.046, the package of Ubuntu 24.04 (5.020) is too old for the LDPC decoder
+          IMAGE: verilator/verilator@sha256:8003e282e9ff02eb446083eb5a3c512225a269f0a7b46a7e392c99468e890018
         run: |
+          docker pull -q "$IMAGE"
           for d in rtl/*/; do
             core=$(basename "$d")
             echo "$core"
-            verilator --lint-only -Wno-WIDTH -Wno-LATCH --top-module "$core" "$d"*.v
+            docker run --rm -v "$PWD:/work" -w /work "$IMAGE" --lint-only -Wno-WIDTH -Wno-LATCH --top-module "$core" "$d"*.v
           done
       - name: No module name twice
         run: '! grep -hoP "^module \K\w+" -r rtl | sort | uniq -d | grep .'

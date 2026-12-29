@@ -14,7 +14,7 @@ This guide goes from an empty machine to checked Verilog. Every step says what y
 | Use the Verilog in your FPGA project | Nothing but the `rtl/` folder. Go to [step 6](#6-use-the-verilog) |
 | Run the reference models | MATLAB |
 | Build and simulate the HDL designs | + MATLAB Coder, Fixed-Point Designer, HDL Coder, a C compiler |
-| Run all tests | + 5G Toolbox (and the Communications Toolbox it requires), Verilator 5, and one table file from [step 7](#7-extract-the-tables-again-optional) |
+| Run all tests | + 5G Toolbox (and the Communications Toolbox it requires), Verilator 5.046, and one table file from [step 7](#7-extract-the-tables-again-optional) |
 | Place and route a core | + AMD Vivado (2026.1 was used) |
 | Extract the tables again | + Python 3 (standard library only), the 3GPP document |
 
@@ -33,8 +33,9 @@ Install the open source tools on Fedora:
 sudo dnf install verilator gcc-c++ python3
 ```
 
-On Debian or Ubuntu the package names are `verilator g++ python3`. The RTL check uses
-`verilator --binary`, so it needs Verilator 5.
+On Debian or Ubuntu the package names are `verilator g++ python3`, but check the version with `verilator --version`. Version
+5.046 was used. The package of Ubuntu 24.04 is 5.020, and that version cannot read the LDPC decoder. In this case
+[build Verilator from its sources](https://verilator.org/guide/latest/install.html).
 
 ## 2. Get the project
 
